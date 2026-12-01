@@ -35,7 +35,7 @@ database management, and programming.
 
 - I enjoy taking pictures with my camera
 - Still improving my skills of my photography
-- I love sweet foods and drinks, military stuff
+- I love sweet foods and drinks, military stuff, astronomy and space
 - I use a lot of AIs... T-T
 
 ## Reach Me <D
